@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haarstudio Figaro Weimar – Inh. Annett Wagner | Friseur Westvorstadt</title>
+  <meta name="description" content="Unverbindlicher Website-Entwurf für das Haarstudio Figaro in Weimar (Martersteigstraße 11) – mit Online-Terminbuchung, Gutscheinen und Pflege-Shop." />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- Open Graph / WhatsApp-Vorschau -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Haarstudio Figaro Weimar – Website-Idee für Annett" />
+  <meta property="og:description" content="Kleine Überraschung: Ein klickbarer Entwurf für figaro-weimar.de mit Online-Terminbuchung, 24/7 Gutscheinen und Click &amp; Collect Pflege-Shop." />
+  <meta property="og:image" content="https://sebka2024.github.io/figaro-weimar/assets/hero-salon.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Local SEO: Schema.org HairSalon Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HairSalon",
+    "name": "Haarstudio Figaro – Inh. Annett Wagner",
+    "url": "https://www.figaro-weimar.de",
+    "telephone": "+49 3643 908099",
+    "priceRange": "€€",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Martersteigstraße 11",
+      "addressLocality": "Weimar",
+      "postalCode": "99423",
+      "addressCountry": "DE"
+    },
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.6",
+      "reviewCount": "37"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday","Wednesday","Thursday","Friday"], "opens": "08:30", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "13:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Persönlicher Hinweis-Banner -->
+  <div class="demo-banner" role="note">
+    <span><strong>Kleine Überraschung &amp; unverbindliche Idee</strong> für Annetts Haarstudio Figaro in Weimar · Alle Buchungs-, Gutschein- &amp; Shop-Funktionen sind zum Ausprobieren klickbar.</span>
+    <button class="demo-banner__btn" id="openRecipeDemo" type="button">QR-Pflegekarte ansehen</button>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="brand" aria-label="Haarstudio Figaro Weimar Startseite">
+        <span class="brand__name">FIGARO</span>
+        <span class="brand__sub">Haarstudio · Weimar</span>
+      </a>
+
+      <nav class="nav" id="mainNav" aria-label="Hauptnavigation">
+        <a href="#leistungen">Leistungen &amp; Preise</a>
+        <a href="#salon">Salon &amp; Atmosphäre</a>
+        <a href="#gutscheine">Gutscheine</a>
+        <a href="#shop">Pflege-Shop</a>
+        <a href="#kontakt">Anfahrt &amp; Parken</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="openCartBtn" type="button" aria-label="Warenkorb öffnen">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-badge" id="cartCount" hidden>0</span>
+        </button>
+        <button class="btn btn--primary" data-open-booking type="button">Termin buchen</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Menü öffnen" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="eyebrow">Weimar · Westvorstadt · Martersteigstraße 11</p>
+          <h1>Zeit für Ruhe.<br />Zeit für Ihr Haar.</h1>
+          <p class="hero__lead">
+            Willkommen im <strong>Haarstudio Figaro</strong> von Annett Wagner. Fernab von Hektik und großen Schaufenstern erwartet Sie bei uns persönliche Beratung, meisterhaftes Handwerk und entspannte Atmosphäre – mit bequemen Parkplätzen direkt vor der Tür.
+          </p>
+          <div class="hero__cta">
+            <button class="btn btn--primary btn--lg" data-open-booking type="button">Termin online buchen</button>
+            <a class="btn btn--outline btn--lg" href="#gutscheine">Gutscheine &amp; Shop</a>
+          </div>
+          <div class="hero__trust">
+            <div class="trust-pill">
+              <span class="stars" aria-label="4,6 von 5 Sternen">★★★★★</span>
+              <span><strong>4,6 / 5</strong> · 37 Google-Bewertungen</span>
+            </div>
+            <div class="trust-pill">
+              <span><strong>24/7 buchbar</strong> · Kostenfreie SMS-Erinnerung</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__media">
+          <div class="media-frame">
+            <img src="assets/hero-salon.jpg" alt="Ruhiges, stilvolles Interieur des Haarstudio Figaro in Weimar" loading="eager" />
+            <div class="floating-card">
+              <span class="floating-card__dot"></span>
+              <div>
+                <strong>Nächster freier Termin</strong>
+                <p id="nextSlotText">Morgen · 10:30 Uhr</p>
+              </div>
+              <button class="btn btn--sm btn--primary" data-open-booking type="button">Sichern</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- USP Leiste -->
+    <section class="usp-bar" aria-label="Unsere Besonderheiten">
+      <div class="container usp-bar__grid">
+        <div class="usp-item">
+          <span class="usp-item__num">01</span>
+          <div>
+            <h3>Diskrete Wohlfühlatmosphäre</h3>
+            <p>Kleiner, ruhiger Salon ohne Schaufenster-Blicke – Ihre persönliche Auszeit in Weimar.</p>
+          </div>
+        </div>
+        <div class="usp-item">
+          <span class="usp-item__num">02</span>
+          <div>
+            <h3>Entspannt parken</h3>
+            <p>Gute Parkmöglichkeiten in der Martersteigstraße (Westvorstadt) statt Innenstadt-Parkplatzsuche.</p>
+          </div>
+        </div>
+        <div class="usp-item">
+          <span class="usp-item__num">03</span>
+          <div>
+            <h3>Online buchen &amp; entspannen</h3>
+            <p>Termine rund um die Uhr wählen oder telefonisch unter 03643 908099 vereinbaren.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Leistungen & Preise -->
+    <section class="section" id="leistungen">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Transparente Orientierung</p>
+            <h2>Leistungen &amp; Preise</h2>
+          </div>
+          <p class="section__desc">
+            Jede Behandlung beginnt mit einer individuellen Beratung. Alle Preise verstehen sich als transparente Richtwerte (inkl. MwSt.) – bei aufwendigen Farbveränderungen klären wir den genauen Umfang vorab.
+          </p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Leistungskategorien" id="serviceTabs">
+          <button class="tab is-active" role="tab" aria-selected="true" data-category="damen" type="button">Damen</button>
+          <button class="tab" role="tab" aria-selected="false" data-category="farbe" type="button">Farbe &amp; Strähnen</button>
+          <button class="tab" role="tab" aria-selected="false" data-category="herren" type="button">Herren &amp; Kinder</button>
+          <button class="tab" role="tab" aria-selected="false" data-category="anlass" type="button">Braut &amp; Styling</button>
+          <button class="tab" role="tab" aria-selected="false" data-category="pflege" type="button">Pflege &amp; Extras</button>
+        </div>
+
+        <div class="service-list" id="serviceList">
+          <!-- Wird dynamisch per app.js gerendert -->
+        </div>
+
+        <div class="info-callout">
+          <div>
+            <strong>Unsicher bei Farbe, Balayage oder Brautfrisur?</strong>
+            <p>Buchen Sie einfach ein kostenfreies 15-Minuten-Beratungsgespräch – so planen wir gemeinsam genau die richtige Zeit für Ihr Wunschergebnis ein.</p>
+          </div>
+          <button class="btn btn--outline" data-open-booking="beratung" type="button">Beratung buchen</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Über uns & Atmosphäre -->
+    <section class="section section--tinted" id="salon">
+      <div class="container about__grid">
+        <div class="about__media">
+          <img src="assets/atmosphere-styling.jpg" alt="Gesundes, glänzendes Haarstyling im Haarstudio Figaro Weimar" loading="lazy" />
+        </div>
+        <div class="about__content">
+          <p class="eyebrow">Über das Haarstudio</p>
+          <h2>Persönlich, ruhig &amp; mit Liebe zum Handwerk</h2>
+          <p>
+            Im <strong>Haarstudio Figaro</strong> steht nicht schnelle Abfertigung im Mittelpunkt, sondern echte Handwerkskunst und ein entspannter Moment nur für Sie. Inhaberin <strong>Annett Wagner</strong> legt besonderen Wert auf typgerechte Schnitte, haarschonende Farbtechniken und ehrliche Beratung.
+          </p>
+          <p>
+            Viele unserer Stammkundinnen und -kunden schätzen genau das, was uns von großen Innenstadt-Salons unterscheidet: keine großen Schaufenster zur Straße, angenehme Ruhe und das gute Gefühl, in erfahrenen Händen zu sein.
+          </p>
+
+          <div class="reviews-mini">
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <p>„Sehr freundliche und kompetente Beratung. Ich liebe die ruhige, diskrete Atmosphäre im kleinen Salon – und man findet immer gut einen Parkplatz.“</p>
+              <span>– Stammkundin aus Weimar (Google-Rezension)</span>
+            </div>
+            <div class="review-card">
+              <div class="review-card__stars">★★★★★</div>
+              <p>„Hier nimmt man sich wirklich Zeit. Schnitt und Farbe sitzen jedes Mal perfekt. Endlich ein Salon, in dem man richtig abschalten kann.“</p>
+              <span>– Bewertung auf Google (4,6 ★ Durchschnitt)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 24/7 Digitale Geschenkgutscheine -->
+    <section class="section" id="gutscheine">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">24/7 Sofort-Geschenk</p>
+            <h2>Online-Gutscheine zum Verschenken</h2>
+          </div>
+          <p class="section__desc">
+            Ob Geburtstag, Muttertag oder Weihnachten: Gestalten Sie Ihren persönlichen Figaro-Gutschein online – sofort als edles PDF zum Ausdrucken oder liebevoll verpackt zur Abholung im Salon.
+          </p>
+        </div>
+
+        <div class="voucher__grid">
+          <form class="voucher-form" id="voucherForm">
+            <div class="form-group">
+              <label>1. Betrag oder Verwöhnpaket wählen</label>
+              <div class="chip-group" id="voucherAmountChips">
+                <button type="button" class="chip" data-voucher-val="30" data-voucher-label="Wertgutschein">30 €</button>
+                <button type="button" class="chip is-active" data-voucher-val="50" data-voucher-label="Wertgutschein">50 €</button>
+                <button type="button" class="chip" data-voucher-val="75" data-voucher-label="Wertgutschein">75 €</button>
+                <button type="button" class="chip" data-voucher-val="100" data-voucher-label="Wertgutschein">100 €</button>
+                <button type="button" class="chip" data-voucher-val="89" data-voucher-label="Verwöhn-Auszeit (Schnitt, Kur & Styling)">Verwöhn-Auszeit · 89 €</button>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="voucherRecipient">2. Für wen ist der Gutschein?</label>
+                <input type="text" id="voucherRecipient" placeholder="z. B. Liebe Mama" maxlength="40" />
+              </div>
+              <div class="form-group">
+                <label for="voucherDelivery">3. Übergabe</label>
+                <select id="voucherDelivery">
+                  <option value="pdf">Sofort per E-Mail (PDF zum Ausdrucken)</option>
+                  <option value="pickup">Gedruckt im Kuvert (Abholung im Salon)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="voucherMessage">4. Persönliche Grußnachricht (optional)</label>
+              <textarea id="voucherMessage" rows="2" maxlength="120" placeholder="Gönn dir eine entspannte Auszeit in Weimar!"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--full">Gutschein in den Warenkorb legen</button>
+            <p class="form-hint">Einlösbar für alle Friseurleistungen &amp; Pflegeprodukte im Haarstudio Figaro Weimar. 3 Jahre gültig.</p>
+          </form>
+
+          <!-- Live-Vorschau der Gutscheinkarte -->
+          <div class="voucher-preview-wrap">
+            <div class="voucher-card" aria-live="polite">
+              <div class="voucher-card__top">
+                <span class="voucher-card__brand">FIGARO · WEIMAR</span>
+                <span class="voucher-card__tag" id="previewDelivery">Sofort-PDF</span>
+              </div>
+              <div class="voucher-card__body">
+                <p class="voucher-card__type" id="previewType">Wertgutschein</p>
+                <div class="voucher-card__amount" id="previewAmount">50 €</div>
+                <p class="voucher-card__for">Für: <strong id="previewRecipient">Einen besonderen Menschen</strong></p>
+                <p class="voucher-card__msg" id="previewMessage">„Gönn dir eine entspannte Auszeit im Haarstudio Figaro.“</p>
+              </div>
+              <div class="voucher-card__footer">
+                <span>Martersteigstraße 11 · 99423 Weimar</span>
+                <span>figaro-weimar.de</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kuratierter Online-Shop (Click & Collect) -->
+    <section class="section section--tinted" id="shop">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="eyebrow">Click &amp; Collect · Salon-Pflege für zuhause</p>
+            <h2>Ausgewählte Haarpflege</h2>
+          </div>
+          <p class="section__desc">
+            Unsere bewährten Salon-Lieblinge einfach online reservieren und bequem bei Ihrem nächsten Termin oder zwischendurch in der Martersteigstraße abholen – inklusive persönlicher Anwendungstipps.
+          </p>
+        </div>
+
+        <div class="shop-feature">
+          <img src="assets/products-care.jpg" alt="Kuratierte Salon-Haarpflegeprodukte" loading="lazy" />
+          <div class="shop-feature__body">
+            <span class="badge">Neu im Salon</span>
+            <h3>Ihr persönliches Pflege-Rezept</h3>
+            <p>Nach jedem Termin erhalten Sie auf Wunsch Ihre individuelle Pflegekarte mit QR-Code. Ist Ihr Shampoo zuhause leer, reservieren Sie es mit zwei Klicks nach – genau abgestimmt auf Ihr Haar.</p>
+            <div class="tabs tabs--compact" id="shopTabs">
+              <button class="tab is-active" data-shop-cat="all" type="button">Alle</button>
+              <button class="tab" data-shop-cat="reinigung" type="button">Shampoo &amp; Kur</button>
+              <button class="tab" data-shop-cat="styling" type="button">Styling &amp; Schutz</button>
+              <button class="tab" data-shop-cat="sets" type="button">Geschenksets</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+          <!-- Wird dynamisch per app.js gerendert -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Kontakt, Öffnungszeiten & Anfahrt -->
+    <section class="section" id="kontakt">
+      <div class="container contact__grid">
+        <div class="contact__info">
+          <p class="eyebrow">Besuchen Sie uns</p>
+          <h2>Anfahrt, Parken &amp; Öffnungszeiten</h2>
+          <p class="section__desc">
+            Sie finden uns in der ruhigen Weimarer Westvorstadt – nur wenige Minuten vom Zentrum entfernt, aber mit entspannten Parkmöglichkeiten direkt in der Umgebung.
+          </p>
+
+          <div class="contact-cards">
+            <div class="contact-card">
+              <h3>Adresse</h3>
+              <p><strong>Haarstudio Figaro</strong><br />Inh. Annett Wagner<br />Martersteigstraße 11<br />99423 Weimar (Westvorstadt)</p>
+            </div>
+            <div class="contact-card">
+              <h3>Telefon &amp; Termin</h3>
+              <p>
+                <a href="tel:+493643908099" class="phone-link">03643 908099</a><br />
+                <span>info@figaro-weimar.de</span>
+              </p>
+              <button class="btn btn--sm btn--primary" data-open-booking type="button">Online buchen</button>
+            </div>
+          </div>
+
+          <div class="hours-box">
+            <h3>Öffnungszeiten</h3>
+            <dl class="hours-list">
+              <div><dt>Montag</dt><dd>Geschlossen</dd></div>
+              <div><dt>Dienstag – Freitag</dt><dd>08:30 – 19:00 Uhr</dd></div>
+              <div><dt>Samstag</dt><dd>08:00 – 13:00 Uhr</dd></div>
+              <div><dt>Sonntag</dt><dd>Geschlossen</dd></div>
+            </dl>
+            <p class="form-hint">*Hinweis für das Gespräch: Abweichende Termine nach individueller Absprache möglich; Zeiten werden einheitlich auf Google, Apple Maps &amp; Gelbe Seiten gepflegt.</p>
+          </div>
+        </div>
+
+        <div class="contact__map">
+          <div class="map-placeholder">
+            <div class="map-pin">
+              <span class="map-pin__dot"></span>
+              <strong>Haarstudio Figaro</strong>
+              <span>Martersteigstraße 11 · 99423 Weimar</span>
+            </div>
+            <div class="map-details">
+              <div><strong>Parken:</strong> Gute Parkmöglichkeiten direkt in der Martersteigstraße</div>
+              <div><strong>ÖPNV:</strong> Kurzer Fußweg aus der Weimarer Westvorstadt &amp; Innenstadt</div>
+              <a class="btn btn--outline btn--sm" href="https://www.google.com/maps/search/?api=1&query=Martersteigstra%C3%9Fe+11+99423+Weimar" target="_blank" rel="noopener">Route in Google Maps öffnen</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div>
+        <span class="brand__name">FIGARO</span>
+        <p>Haarstudio Figaro · Inh. Annett Wagner · Martersteigstraße 11 · 99423 Weimar</p>
+      </div>
+      <div class="footer__links">
+        <a href="#leistungen">Leistungen</a>
+        <a href="#gutscheine">Gutscheine</a>
+        <a href="#shop">Shop</a>
+        <button class="link-btn" id="openLegalBtn" type="button">Impressum &amp; Datenschutz</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal: Online-Terminbuchung -->
+  <div class="modal" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingTitle" hidden>
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog">
+      <div class="modal__header">
+        <div>
+          <p class="eyebrow">Online-Terminbuchung · 24/7</p>
+          <h2 id="bookingTitle">Termin im Haarstudio Figaro</h2>
+        </div>
+        <button class="close-btn" data-close-modal type="button" aria-label="Schließen">&times;</button>
+      </div>
+
+      <div class="stepper" id="bookingStepper">
+        <span class="step is-active" data-step="1">1. Leistung</span>
+        <span class="step" data-step="2">2. Datum &amp; Zeit</span>
+        <span class="step" data-step="3">3. Ihre Daten</span>
+      </div>
+
+      <div class="modal__body" id="bookingBody">
+        <!-- Step 1 -->
+        <div class="booking-step" data-step-panel="1">
+          <div class="form-group">
+            <label for="bookingServiceSelect">Wählen Sie Ihre Wunschleistung</label>
+            <select id="bookingServiceSelect"></select>
+          </div>
+          <div class="service-summary" id="bookingServiceSummary"></div>
+          <div class="smart-notice" id="bookingSmartNotice" hidden>
+            <strong>Hinweis zur Terminplanung:</strong> Für aufwendige Farb- oder Brautpakete buchen Sie zunächst ein kostenfreies 15-Minuten-Beratungsgespräch, damit wir Ihren Haupttermin perfekt einplanen können.
+          </div>
+          <div class="modal__footer">
+            <span></span>
+            <button class="btn btn--primary" id="toStep2Btn" type="button">Weiter zu Datum &amp; Zeit</button>
+          </div>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="booking-step" data-step-panel="2" hidden>
+          <div class="form-group">
+            <label>Wählen Sie einen Tag (Di–Sa)</label>
+            <div class="date-strip" id="dateStrip"></div>
+          </div>
+          <div class="form-group">
+            <label>Freie Uhrzeiten</label>
+            <div class="time-grid" id="timeGrid"></div>
+          </div>
+          <div class="modal__footer">
+            <button class="btn btn--outline" id="backToStep1Btn" type="button">Zurück</button>
+            <button class="btn btn--primary" id="toStep3Btn" type="button" disabled>Weiter zu Ihren Daten</button>
+          </div>
+        </div>
+
+        <!-- Step 3 -->
+        <form class="booking-step" data-step-panel="3" id="bookingConfirmForm" hidden>
+          <div class="booking-recap" id="bookingRecap"></div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="guestName">Vor- &amp; Nachname *</label>
+              <input type="text" id="guestName" required placeholder="z. B. Maria Richter" />
+            </div>
+            <div class="form-group">
+              <label for="guestPhone">Mobilnummer (für SMS-Erinnerung) *</label>
+              <input type="tel" id="guestPhone" required placeholder="0170 1234567" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="guestEmail">E-Mail-Adresse *</label>
+            <input type="email" id="guestEmail" required placeholder="name@beispiel.de" />
+          </div>
+          <div class="form-group">
+            <label for="guestNote">Wünsche oder Hinweise (optional)</label>
+            <input type="text" id="guestNote" placeholder="z. B. sehr dickes Haar, Wunsch nach Beratung" />
+          </div>
+          <label class="checkbox-row">
+            <input type="checkbox" id="smsReminder" checked />
+            <span>Kostenfreie SMS-Erinnerung 24 Stunden vor dem Termin erhalten</span>
+          </label>
+          <label class="checkbox-row">
+            <input type="checkbox" id="cancelPolicy" required />
+            <span>Ich akzeptiere die kostenfreie Stornierung bis 24h vor dem Termin.</span>
+          </label>
+          <div class="modal__footer">
+            <button class="btn btn--outline" id="backToStep2Btn" type="button">Zurück</button>
+            <button class="btn btn--primary" type="submit">Termin verbindlich anfragen</button>
+          </div>
+        </form>
+
+        <!-- Step 4: Bestätigung -->
+        <div class="booking-step" data-step-panel="4" hidden>
+          <div class="success-state">
+            <div class="success-icon">✓</div>
+            <h3>Ihr Termin ist reserviert!</h3>
+            <p id="bookingSuccessText"></p>
+            <div class="success-actions">
+              <button class="btn btn--outline" id="downloadIcsBtn" type="button">In Kalender speichern (.ics)</button>
+              <button class="btn btn--primary" data-close-modal type="button">Fertig</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Drawer: Warenkorb (Click & Collect + Gutscheine) -->
+  <aside class="drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Warenkorb" hidden>
+    <div class="drawer__backdrop" data-close-cart></div>
+    <div class="drawer__panel">
+      <div class="drawer__header">
+        <h2>Ihr Warenkorb</h2>
+        <button class="close-btn" data-close-cart type="button" aria-label="Schließen">&times;</button>
+      </div>
+      <div class="drawer__body" id="cartItems"></div>
+      <div class="drawer__footer" id="cartFooter" hidden>
+        <div class="form-group">
+          <label for="pickupMode">Übergabe / Abholung</label>
+          <select id="pickupMode">
+            <option value="next-visit">Click &amp; Collect: Beim nächsten Termin (0,00 €)</option>
+            <option value="salon">Click &amp; Collect: Abholung im Salon (0,00 €)</option>
+            <option value="shipping">DHL-Versand innerhalb Deutschlands (4,90 € / ab 49 € frei)</option>
+          </select>
+        </div>
+        <div class="cart-totals">
+          <div class="cart-totals__row"><span>Zwischensumme</span><strong id="cartSubtotal">0,00 €</strong></div>
+          <div class="cart-totals__row"><span>Versand / Abholung</span><span id="cartShipping">0,00 €</span></div>
+          <div class="cart-totals__row cart-totals__grand"><span>Gesamtsumme</span><strong id="cartGrandTotal">0,00 €</strong></div>
+        </div>
+        <button class="btn btn--primary btn--full btn--lg" id="checkoutDemoBtn" type="button">Bestellung abschließen (Demo)</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Modal: QR-Pflegekarte Demo -->
+  <div class="modal" id="recipeModal" role="dialog" aria-modal="true" aria-labelledby="recipeTitle" hidden>
+    <div class="modal__backdrop" data-close-recipe></div>
+    <div class="modal__dialog modal__dialog--sm">
+      <div class="modal__header">
+        <div>
+          <p class="eyebrow">Konzept-Beispiel: Salon &harr; Shop</p>
+          <h2 id="recipeTitle">Persönliche Pflege-Rezeptkarte</h2>
+        </div>
+        <button class="close-btn" data-close-recipe type="button" aria-label="Schließen">&times;</button>
+      </div>
+      <div class="modal__body">
+        <div class="recipe-card">
+          <p class="recipe-card__head">FIGARO WEIMAR · IHR PFLEGE-REZEPT</p>
+          <p><strong>Für:</strong> Frau Richter · <strong>Datum:</strong> Heute</p>
+          <ul>
+            <li><strong>Reinigung:</strong> Feuchtigkeits-Shampoo (haselnussgroß, 2× waschen)</li>
+            <li><strong>Intensivpflege:</strong> Seidenglanz-Haarmaske (1× wöchentlich, 5 Min.)</li>
+            <li><strong>Schutz:</strong> Hitzeschutz-Spray vor dem Föhnen</li>
+          </ul>
+          <div class="recipe-card__qr">
+            <div class="qr-box" aria-hidden="true">QR</div>
+            <div>
+              <strong>Einfach nachbestellen</strong>
+              <p>Code scannen &amp; Produkte auf <em>figaro-weimar.de/shop</em> zur Abholung reservieren – statt online woanders zu suchen.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Impressum & Datenschutz -->
+  <div class="modal" id="legalModal" role="dialog" aria-modal="true" aria-labelledby="legalTitle" hidden>
+    <div class="modal__backdrop" data-close-legal></div>
+    <div class="modal__dialog modal__dialog--sm">
+      <div class="modal__header">
+        <h2 id="legalTitle">Impressum &amp; Datenschutz (Muster)</h2>
+        <button class="close-btn" data-close-legal type="button" aria-label="Schließen">&times;</button>
+      </div>
+      <div class="modal__body legal-text">
+        <p><strong>Hinweis zur Entwurfs-Vorschau</strong><br />
+        Diese Seite ist eine rein private, nicht-kommerzielle Design-Studie (unverbindliche Idee) und <strong>kein</strong> aktiver Online-Auftritt des Haarstudio Figaro. Es werden keine echten Termine gebucht, keine Bestellungen ausgelöst und keine personenbezogenen Daten gespeichert oder an Dritte übertragen. Die Seite ist für Suchmaschinen gesperrt (<code>noindex</code>).</p>
+        <p><strong>Muster-Angaben für den späteren Live-Betrieb (§ 5 DDG)</strong><br />
+        Haarstudio Figaro · Inhaberin: Annett Wagner<br />
+        Martersteigstraße 11, 99423 Weimar<br />
+        Telefon: 03643 908099 · E-Mail: info@figaro-weimar.de<br />
+        <em>Vor Live-Schaltung zu ergänzen:</em> Handwerkskammer Erfurt, ggf. USt-IdNr., vollständige DSGVO-Datenschutzerklärung sowie AGB &amp; Widerrufsbelehrung.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast-Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
